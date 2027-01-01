@@ -105,7 +105,7 @@ class TestExtractionWithStyling:
             from kaos_content.model.document import ContentDocument
             from kaos_content.model.inlines import Link, Strong, Text
             from kaos_content.traversal import find_by_type, find_links
-            from kaos_office.docx.writer import write_docx  # ty: ignore[unresolved-import]
+            from kaos_office.docx.writer import write_docx  # ty: ignore[import-not-found]
         except ImportError:
             pytest.skip("kaos-office / kaos-content not available")
 

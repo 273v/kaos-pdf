@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- **Minimum versions raised past known vulnerabilities.** `pillow>=13.0.0` is now a
+  direct requirement, because page rendering and OCR go through it, and the `[tables]`
+  extra needs `pdfplumber>=0.11.9`, which brings a fixed `pdfminer.six`. The lock file
+  also moves to fixed releases of `certifi`, `pyjwt` and `urllib3`.
+
 ## [0.1.9] — 2026-11-06
 
 ### Fixed
