@@ -24,7 +24,7 @@ pytest.importorskip("kaos_mcp")
 from kaos_core import KaosContext, KaosRuntime, KaosSettings
 from kaos_core.types.enums import StorageBackend
 from kaos_core.vfs import VFSConfig, VirtualFileSystem
-from kaos_mcp import create_app  # ty: ignore[unresolved-import]
+from kaos_mcp import create_app  # ty: ignore[import-not-found]
 from mcp import types
 from mcp.shared.memory import create_connected_server_and_client_session
 from pydantic import AnyUrl

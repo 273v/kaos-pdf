@@ -96,7 +96,7 @@ class RapidOcrEngine(OCREngine):
                 installed.
         """
         try:
-            from rapidocr import RapidOCR  # ty: ignore[unresolved-import]
+            from rapidocr import RapidOCR  # ty: ignore[import-not-found]
         except ImportError as exc:
             raise RapidOcrNotInstalledError() from exc
         self._engine = RapidOCR(params=params) if params else RapidOCR()

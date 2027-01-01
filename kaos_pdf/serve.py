@@ -28,7 +28,7 @@ def main(argv: list[str] | None = None) -> None:
 
     try:
         from kaos_core import KaosRuntime
-        from kaos_mcp import KaosMCPServer, KaosMCPSettings  # ty: ignore[unresolved-import]
+        from kaos_mcp import KaosMCPServer, KaosMCPSettings  # ty: ignore[import-not-found]
     except ImportError:
         print(
             "Error: MCP server requires the 'mcp' extra.\n"
